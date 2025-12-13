@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>TypedLibrary</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>📚 TypedLibrary</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- Add Book Form -->
+    <section class="card">
+      <h2>Add Book</h2>
+      <form id="addBookForm">
+        <div class="form-row">
+          <label>Title</label>
+          <input id="title" type="text" name="title" />
+        </div>
+
+        <div class="form-row">
+          <label>Author</label>
+          <input id="author" type="text" name="author" />
+        </div>
+
+        <div class="form-row">
+          <label>Year</label>
+          <input id="year" type="number" name="year" />
+        </div>
+
+        <div class="form-row">
+          <label>Type</label>
+          <select id="type" name="type">
+            <option value="science">Science</option>
+            <option value="fantasy">Fantasy</option>
+            <option value="technology">Technology</option>
+            <option value="history">History</option>
+          </select>
+        </div>
+
+        <input id="addBook" class="btn" type="submit" value="Add book" />
+      </form>
+    </section>
+
+    <!-- Filters -->
+    <section class="card">
+      <h2>Filters</h2>
+
+      <div class="form-row">
+        <label>Search</label>
+        <input id="search" type="text">
+      </div>
+
+      <div class="form-row">
+        <label>Type</label>
+        <select id="filterType">
+          <option value="all">All</option>
+          <option value="science">Science</option>
+          <option value="fantasy">Fantasy</option>
+          <option value="technology">Technology</option>
+          <option value="history">History</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <button id="applyFilter" class="btn">Apply</button>
+      </div>
+    </section>
+
+    <!-- Book List -->
+    <section class="card">
+      <h2>Books</h2>
+      <ul id="booksList" class="book-list"></ul>
+    </section>
+
+  </main>
+  <script type="module" src="/src/app.ts"></script>
+</body>
+
+</html>
