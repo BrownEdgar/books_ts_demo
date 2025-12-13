@@ -52,31 +52,39 @@
     <section class="card">
       <h2>Filters</h2>
 
-      <div class="form-row">
-        <label>Search</label>
-        <input id="search" type="text">
-      </div>
+      <form id="filterForm">
+        <div class="form-row">
+          <label>Search</label>
+          <input id="search" type="text">
+        </div>
 
-      <div class="form-row">
-        <label>Type</label>
-        <select id="filterType">
-          <option value="all">All</option>
-          <option value="science">Science</option>
-          <option value="fantasy">Fantasy</option>
-          <option value="technology">Technology</option>
-          <option value="history">History</option>
-        </select>
-      </div>
+        <div class="form-row">
+          <label>Type</label>
+          <select id="filterType">
+            <option value="all">All</option>
+            <option value="science">Science</option>
+            <option value="fantasy">Fantasy</option>
+            <option value="technology">Technology</option>
+            <option value="history">History</option>
+          </select>
+        </div>
 
-      <div class="form-row">
-        <button id="applyFilter" class="btn">Apply</button>
-      </div>
+        <div class="form-row">
+          <button id="applyFilter" class="btn">Apply</button>
+        </div>
+      </form>
     </section>
 
     <!-- Book List -->
     <section class="card">
       <h2>Books</h2>
       <ul id="booksList" class="book-list"></ul>
+      <hr>
+      <div id="pagination">
+        <button id="prevPage" class="btn">Previous</button>
+        <ul id="paginationList"></ul>
+        <button id="nextPage" class="btn">Next</button>
+      </div>
     </section>
 
   </main>

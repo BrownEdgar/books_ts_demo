@@ -2,7 +2,7 @@ export enum BookType {
   FANTASY = "FANTASY",
   HISTORY = "HISTORY",
   SCIENCE = "SCIENCE",
-  TECNOLOGY = "TECNOLOGY",
+  TECHNOLOGY = "TECHNOLOGY",
 }
 
 export interface IBookWID {
