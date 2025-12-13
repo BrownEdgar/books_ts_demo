@@ -1,13 +1,16 @@
 import BookService from './services/bookService';
 import Storage from './services/storage';
-import type { IBookWID } from './types/book';
+import type { IBook, IBookWID } from './types/book';
 
 const addBookForm = document.getElementById('addBookForm') as HTMLFormElement;
 const bookList = document.getElementById('booksList') as HTMLUListElement;
 
 // Initial render of books
 BookService.renderBooks(bookList);
-Storage.saveData('books', BookService.getAllBooks());
+const books = Storage.getData<IBook[]>('books');
+if (books === null) {
+  Storage.saveData('books', BookService.getAllBooks());
+}
 
 // Handle form submission to add a new book
 addBookForm.addEventListener('submit', (e) => {
