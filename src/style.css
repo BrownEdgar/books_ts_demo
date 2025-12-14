@@ -74,13 +74,18 @@ input, select {
 }
 
 #paginationList>li {
-  padding: 10px;
+  padding: 10px 16px;
   border: 1px solid #ddd;
   border-radius: 6px;
   cursor: pointer;
   background: #fff;
 
   &:hover {
+    background: #4a63e7;
+    color: #fff;
+  }
+
+  &.active {
     background: #4a63e7;
     color: #fff;
   }

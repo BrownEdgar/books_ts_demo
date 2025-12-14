@@ -5,6 +5,9 @@ export enum BookType {
   TECHNOLOGY = "TECHNOLOGY",
 }
 
+
+
+
 export interface IBookWID {
   title: string;
   author: string;
