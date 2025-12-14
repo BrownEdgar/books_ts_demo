@@ -1,4 +1,4 @@
-import { PER_PAGE, typeMap } from './constants/constants';
+import { PER_PAGE } from './constants/constants';
 import BookService from './services/bookService';
 import Storage from './services/storage';
 import type { IBook, IBookWID } from './types/book';
@@ -38,8 +38,10 @@ addBookForm?.addEventListener('submit', (e) => {
     title: formEntries.title as string,
     author: formEntries.author as string,
     year: Number(formEntries.year),
-    type: typeMap[formEntries.type as string] || BookType.FANTASY,
+
   };
+
+  console.log(111);
 
   BookService.addBook(newBook);
   if (bookList) {

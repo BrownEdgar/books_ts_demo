@@ -2,12 +2,6 @@ import { BookType, type IBook } from '../types/book';
 
 export const PER_PAGE = 6;
 
-export const typeMap: Record<string, BookType> = {
-  'fantasy': BookType.FANTASY,
-  'history': BookType.HISTORY,
-  'science': BookType.SCIENCE,
-  'technology': BookType.TECHNOLOGY,
-};
 
 export const books: Array<IBook> = [
   { id: 1, title: "1984", author: "George Orwell", year: 1949, type: BookType.FANTASY },
